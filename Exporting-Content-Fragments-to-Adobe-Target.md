@@ -31,9 +31,39 @@ The Adobe Target workspaces do not exist in Adobe Target itself. They are define
 > Adobe Target workspaces can be used to allow members of an organization (group) to create and manage offers and activities for this organization only; without giving access to other users. For example, country-specific organizations within a global concern.
 
 
-## Exporting a Content Fragment to Adobe Target
+### Exporting a Content Fragment to Adobe Target
 
 > **CAUTION**
 For media assets, such as images, only a reference is exported to Target. The asset itself remains stored in AEM Assets and is delivered from the AEM publish instance.
 
 Due to this the Content Fragment, with all related assets, must be published before exporting to Target.
+
+### Using your Content Fragments in Adobe Target
+
+After performing the preceding tasks, the Content Fragment displays on the Offers page in Target. See [specific Target documentation](https://experienceleague.adobe.com/docs/target/using/integrate/aem/fragments/content-fragments-aem.html?lang=en) to learn about what you can achieve there.
+
+> **NOTE**
+> When viewing a Content Fragment in Adobe Target, the last modified date that is seen is the date that the fragment was last modified in AEM, > not the date that the fragment was last exported to Adobe Target.
+
+### Deleting a Content Fragment already exported to Adobe Target
+
+As with exporting, deleting a content fragment from Adobe Target can also be selected from the top toolbar of the Assets console once the fragment has been selected:
+
+Delete in Adobe Target
+
+Deleting a content fragment that has already been exported to Target may cause problems if the fragment is already being used in an offer in Target. Deleting the fragment would render the offer unusable as the fragment content is being delivered by AEM.
+
+To avoid such situations:
+
+* If the Content Fragment is not being currently used in an activity, AEM allows the user to delete the fragment without a warning message.
+
+* If the Content Fragment is currently in use by an activity in Target, an error message warns the AEM user about possible consequences that deleting the fragment will have on the activity.
+
+The error message in AEM does not prohibit the user from (force-)deleting the Content Fragment. If the Content Fragment is deleted:
+
+  * The Target offer with AEM Content Fragment may show undesired behavior
+    * The offer will likely still render, as the Content Fragment was pushed to Target
+    * Any references in the Content Fragment may not work correctly if referenced assets were deleted in AEM as well.
+  * Of course, any further modifications to the Content Fragment are impossible as the Content Fragment does not exist anymore in AEM.
+
+
