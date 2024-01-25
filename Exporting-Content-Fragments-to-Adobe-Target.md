@@ -16,7 +16,7 @@ to Adobe Target (Target). They can then be used as offers in Target activities, 
 
 ## Available Actions
 
-[Exporting a Content Fragment to Adobe Target](https://github.com/adobe/aem-uix-examples/wiki/Exporting-Content-Fragments-to-Adobe-Target#exporting-a-content-fragment-to-adobe-target)
+[Exporting a Content Fragment to Adobe Target](#exporting-a-content-fragment-to-adobe-target)
 
 Use your Content Fragments in Adobe Target
 And also Delete a Content Fragment already exported to Adobe Target
