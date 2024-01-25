@@ -19,7 +19,7 @@ to Adobe Target (Target). They can then be used as offers in Target activities, 
 [Exporting a Content Fragment to Adobe Target](#exporting-a-content-fragment-to-adobe-target)
 
 [Use your Content Fragments in Adobe Target](#using-your-content-fragments-in-adobe-target)
-And also Delete a Content Fragment already exported to Adobe Target
+And also [Delete a Content Fragment already exported to Adobe Target]()
 
 Content Fragments can be exported to the default workspace in Adobe Target, or to user-defined workspaces for Adobe Target.
 
